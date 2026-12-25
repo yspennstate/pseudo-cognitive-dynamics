@@ -1,5 +1,7 @@
 # Mathematics of Pseudo-Cognitive Dynamics
 
+Zenodo: [doi:10.5281/zenodo.24151630](https://doi.org/10.5281/zenodo.24151630) (all versions).
+
 Persistent memory, error learning, and verifiable mathematical research in AI systems.
 
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
